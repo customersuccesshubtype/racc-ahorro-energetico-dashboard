@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-21T13:19:17Z",
+  "generated_at": "2026-11-22T13:11:00Z",
   "all": {
     "date_from": "2026-01-31",
-    "date_to": "2026-11-22",
+    "date_to": "2026-11-23",
     "funnel": [
       {
         "origen": "Landing",
@@ -101,7 +101,7 @@
   },
   "month": {
     "date_from": "2026-11-01",
-    "date_to": "2026-11-22",
+    "date_to": "2026-11-23",
     "funnel": [
       {
         "origen": "WA",
@@ -164,8 +164,8 @@
     }
   },
   "week": {
-    "date_from": "2026-11-15",
-    "date_to": "2026-11-22",
+    "date_from": "2026-11-16",
+    "date_to": "2026-11-23",
     "funnel": [
       {
         "origen": "WA",
