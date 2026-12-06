@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T14:08:08Z",
+  "generated_at": "2026-12-06T14:17:01Z",
   "all": {
     "date_from": "2026-01-31",
-    "date_to": "2026-12-06",
+    "date_to": "2026-12-07",
     "funnel": [
       {
         "origen": "Landing",
@@ -101,7 +101,7 @@
   },
   "month": {
     "date_from": "2026-12-01",
-    "date_to": "2026-12-06",
+    "date_to": "2026-12-07",
     "funnel": [
       {
         "origen": "WA",
@@ -141,12 +141,12 @@
     }
   },
   "week": {
-    "date_from": "2026-11-29",
-    "date_to": "2026-12-06",
+    "date_from": "2026-11-30",
+    "date_to": "2026-12-07",
     "funnel": [
       {
         "origen": "WA",
-        "conversaciones": 8,
+        "conversaciones": 7,
         "factura_total": 4,
         "factura_chat": 4,
         "factura_dades": 2,
@@ -159,7 +159,7 @@
     "closure": [
       {
         "tipologia": "Automatitzada",
-        "total": 5
+        "total": 4
       },
       {
         "tipologia": "No cotitzable",
