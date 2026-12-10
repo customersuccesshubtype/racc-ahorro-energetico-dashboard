@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T18:45:42Z",
+  "generated_at": "2026-12-10T20:42:56Z",
   "all": {
     "date_from": "2026-01-31",
-    "date_to": "2026-12-10",
+    "date_to": "2026-12-11",
     "funnel": [
       {
         "origen": "Landing",
@@ -17,9 +17,9 @@
       },
       {
         "origen": "WA",
-        "conversaciones": 1311,
-        "factura_total": 876,
-        "factura_chat": 740,
+        "conversaciones": 1312,
+        "factura_total": 877,
+        "factura_chat": 741,
         "factura_dades": 509,
         "cotitzacions": 313,
         "contractes": 58,
@@ -45,7 +45,7 @@
       },
       {
         "tipologia": "No cotitzable",
-        "total": 438
+        "total": 439
       },
       {
         "tipologia": "Handoff - Sense motiu",
@@ -101,13 +101,13 @@
   },
   "month": {
     "date_from": "2026-12-01",
-    "date_to": "2026-12-10",
+    "date_to": "2026-12-11",
     "funnel": [
       {
         "origen": "WA",
-        "conversaciones": 12,
-        "factura_total": 8,
-        "factura_chat": 8,
+        "conversaciones": 13,
+        "factura_total": 9,
+        "factura_chat": 9,
         "factura_dades": 3,
         "cotitzacions": 1,
         "contractes": 0,
@@ -136,12 +136,12 @@
         "total": 4
       },
       {
-        "tipologia": "Ahorro negatiu",
+        "tipologia": "No cotitzable",
         "total": 2
       },
       {
-        "tipologia": "No cotitzable",
-        "total": 1
+        "tipologia": "Ahorro negatiu",
+        "total": 2
       }
     ],
     "incorrect": {
@@ -152,8 +152,8 @@
     }
   },
   "week": {
-    "date_from": "2026-12-03",
-    "date_to": "2026-12-10",
+    "date_from": "2026-12-04",
+    "date_to": "2026-12-11",
     "funnel": [
       {
         "origen": "WA",
@@ -476,12 +476,25 @@
     },
     {
       "semana": "2026-12-07",
-      "conversaciones": 7,
+      "conversaciones": 8,
       "cotitzacions": 1,
       "contractes": 0
     }
   ],
   "raw": [
+    {
+      "conversation_id": "01a25f3c-4338-7830-bb23-56f56a1c0425",
+      "fecha": "2026-12-10",
+      "origen": "WA",
+      "factura": 1,
+      "factura_chat": 1,
+      "factura_dades": 0,
+      "cotizacion": 0,
+      "contrato": 0,
+      "contrato_luz": 0,
+      "contrato_gas": 0,
+      "tipologia": "No cotizable"
+    },
     {
       "conversation_id": "01a25b42-d256-7e62-8e23-a7227bf91cb0",
       "fecha": "2026-12-09",
