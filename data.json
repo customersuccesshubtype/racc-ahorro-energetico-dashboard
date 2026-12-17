@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T15:53:08Z",
+  "generated_at": "2026-12-17T11:31:49Z",
   "all": {
     "date_from": "2026-01-31",
-    "date_to": "2026-12-17",
+    "date_to": "2026-12-18",
     "funnel": [
       {
         "origen": "Landing",
@@ -101,7 +101,7 @@
   },
   "month": {
     "date_from": "2026-12-01",
-    "date_to": "2026-12-17",
+    "date_to": "2026-12-18",
     "funnel": [
       {
         "origen": "WA",
@@ -160,26 +160,15 @@
     }
   },
   "week": {
-    "date_from": "2026-12-10",
-    "date_to": "2026-12-17",
+    "date_from": "2026-12-11",
+    "date_to": "2026-12-18",
     "funnel": [
       {
         "origen": "WA",
         "conversaciones": 11,
         "factura_total": 4,
         "factura_chat": 4,
-        "factura_dades": 1,
-        "cotitzacions": 0,
-        "contractes": 0,
-        "contractes_llum": 0,
-        "contractes_gas": 0
-      },
-      {
-        "origen": "Landing",
-        "conversaciones": 1,
-        "factura_total": 1,
-        "factura_chat": 1,
-        "factura_dades": 1,
+        "factura_dades": 2,
         "cotitzacions": 1,
         "contractes": 0,
         "contractes_llum": 0,
@@ -189,15 +178,11 @@
     "closure": [
       {
         "tipologia": "Automatitzada",
-        "total": 5
+        "total": 6
       },
       {
         "tipologia": "Handoff - Sense motiu",
         "total": 3
-      },
-      {
-        "tipologia": "No cotitzable",
-        "total": 2
       },
       {
         "tipologia": "Massa reintents",
