@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T10:34:46Z",
+  "generated_at": "2026-12-20T10:40:59Z",
   "all": {
     "date_from": "2026-01-31",
-    "date_to": "2026-12-20",
+    "date_to": "2026-12-21",
     "funnel": [
       {
         "origen": "Landing",
@@ -17,11 +17,11 @@
       },
       {
         "origen": "WA",
-        "conversaciones": 1327,
-        "factura_total": 883,
-        "factura_chat": 747,
-        "factura_dades": 510,
-        "cotitzacions": 313,
+        "conversaciones": 1329,
+        "factura_total": 884,
+        "factura_chat": 748,
+        "factura_dades": 511,
+        "cotitzacions": 314,
         "contractes": 58,
         "contractes_llum": 47,
         "contractes_gas": 24
@@ -49,7 +49,7 @@
       },
       {
         "tipologia": "Handoff - Sense motiu",
-        "total": 352
+        "total": 353
       },
       {
         "tipologia": "Error arxiu factura",
@@ -61,7 +61,7 @@
       },
       {
         "tipologia": "Massa reintents",
-        "total": 193
+        "total": 194
       },
       {
         "tipologia": "Sense estalvi (llum)",
@@ -93,7 +93,7 @@
       }
     ],
     "incorrect": {
-      "total_cot": 896,
+      "total_cot": 897,
       "cot_ko": 65,
       "ko_llum": 52,
       "ko_gas": 13
@@ -101,15 +101,15 @@
   },
   "month": {
     "date_from": "2026-12-01",
-    "date_to": "2026-12-20",
+    "date_to": "2026-12-21",
     "funnel": [
       {
         "origen": "WA",
-        "conversaciones": 28,
-        "factura_total": 15,
-        "factura_chat": 15,
-        "factura_dades": 4,
-        "cotitzacions": 1,
+        "conversaciones": 30,
+        "factura_total": 16,
+        "factura_chat": 16,
+        "factura_dades": 5,
+        "cotitzacions": 2,
         "contractes": 0,
         "contractes_llum": 0,
         "contractes_gas": 0
@@ -133,19 +133,19 @@
       },
       {
         "tipologia": "Handoff - Sense motiu",
-        "total": 10
+        "total": 11
       },
       {
         "tipologia": "No cotitzable",
         "total": 4
       },
       {
-        "tipologia": "Ahorro negatiu",
+        "tipologia": "Massa reintents",
         "total": 2
       },
       {
-        "tipologia": "Massa reintents",
-        "total": 1
+        "tipologia": "Ahorro negatiu",
+        "total": 2
       },
       {
         "tipologia": "Sense estalvi (llum)",
@@ -157,23 +157,23 @@
       }
     ],
     "incorrect": {
-      "total_cot": 3,
+      "total_cot": 4,
       "cot_ko": 0,
       "ko_llum": 0,
       "ko_gas": 0
     }
   },
   "week": {
-    "date_from": "2026-12-13",
-    "date_to": "2026-12-20",
+    "date_from": "2026-12-14",
+    "date_to": "2026-12-21",
     "funnel": [
       {
         "origen": "WA",
-        "conversaciones": 14,
-        "factura_total": 6,
-        "factura_chat": 6,
-        "factura_dades": 1,
-        "cotitzacions": 0,
+        "conversaciones": 16,
+        "factura_total": 7,
+        "factura_chat": 7,
+        "factura_dades": 2,
+        "cotitzacions": 1,
         "contractes": 0,
         "contractes_llum": 0,
         "contractes_gas": 0
@@ -197,14 +197,14 @@
       },
       {
         "tipologia": "Handoff - Sense motiu",
-        "total": 5
-      },
-      {
-        "tipologia": "No cotitzable",
-        "total": 1
+        "total": 6
       },
       {
         "tipologia": "Massa reintents",
+        "total": 2
+      },
+      {
+        "tipologia": "No cotitzable",
         "total": 1
       },
       {
@@ -217,7 +217,7 @@
       }
     ],
     "incorrect": {
-      "total_cot": 0,
+      "total_cot": 1,
       "cot_ko": 0,
       "ko_llum": 0,
       "ko_gas": 0
@@ -502,12 +502,38 @@
     },
     {
       "semana": "2026-12-14",
-      "conversaciones": 18,
-      "cotitzacions": 0,
+      "conversaciones": 20,
+      "cotitzacions": 1,
       "contractes": 0
     }
   ],
   "raw": [
+    {
+      "conversation_id": "01a29063-233d-7453-baed-633f42c75f04",
+      "fecha": "2026-12-19",
+      "origen": "WA",
+      "factura": 0,
+      "factura_chat": 0,
+      "factura_dades": 0,
+      "cotizacion": 0,
+      "contrato": 0,
+      "contrato_luz": 0,
+      "contrato_gas": 0,
+      "tipologia": "Demasiados reintentos"
+    },
+    {
+      "conversation_id": "01a28f97-9c39-7670-be7f-ddddc9da8a42",
+      "fecha": "2026-12-19",
+      "origen": "WA",
+      "factura": 1,
+      "factura_chat": 1,
+      "factura_dades": 1,
+      "cotizacion": 1,
+      "contrato": 0,
+      "contrato_luz": 0,
+      "contrato_gas": 0,
+      "tipologia": "Handoff - Sin motivo"
+    },
     {
       "conversation_id": "01a28d8b-bb68-71b1-90d7-c3c799b1978f",
       "fecha": "2026-12-19",
