@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-22T12:31:04Z",
+  "generated_at": "2026-12-23T12:05:57Z",
   "all": {
     "date_from": "2026-01-31",
-    "date_to": "2026-12-23",
+    "date_to": "2026-12-24",
     "funnel": [
       {
         "origen": "Landing",
-        "conversaciones": 1557,
-        "factura_total": 1043,
+        "conversaciones": 1558,
+        "factura_total": 1044,
         "factura_chat": 852,
-        "factura_dades": 665,
-        "cotitzacions": 429,
+        "factura_dades": 666,
+        "cotitzacions": 430,
         "contractes": 69,
         "contractes_llum": 57,
         "contractes_gas": 20
       },
       {
         "origen": "WA",
-        "conversaciones": 1337,
+        "conversaciones": 1338,
         "factura_total": 889,
         "factura_chat": 751,
         "factura_dades": 514,
@@ -41,7 +41,7 @@
     "closure": [
       {
         "tipologia": "Automatitzada",
-        "total": 1674
+        "total": 1675
       },
       {
         "tipologia": "No cotitzable",
@@ -49,7 +49,7 @@
       },
       {
         "tipologia": "Handoff - Sense motiu",
-        "total": 355
+        "total": 356
       },
       {
         "tipologia": "Error arxiu factura",
@@ -93,7 +93,7 @@
       }
     ],
     "incorrect": {
-      "total_cot": 897,
+      "total_cot": 898,
       "cot_ko": 65,
       "ko_llum": 52,
       "ko_gas": 13
@@ -101,11 +101,11 @@
   },
   "month": {
     "date_from": "2026-12-01",
-    "date_to": "2026-12-23",
+    "date_to": "2026-12-24",
     "funnel": [
       {
         "origen": "WA",
-        "conversaciones": 38,
+        "conversaciones": 39,
         "factura_total": 21,
         "factura_chat": 19,
         "factura_dades": 8,
@@ -116,11 +116,11 @@
       },
       {
         "origen": "Landing",
-        "conversaciones": 7,
-        "factura_total": 6,
+        "conversaciones": 8,
+        "factura_total": 7,
         "factura_chat": 6,
-        "factura_dades": 3,
-        "cotitzacions": 2,
+        "factura_dades": 4,
+        "cotitzacions": 3,
         "contractes": 0,
         "contractes_llum": 0,
         "contractes_gas": 0
@@ -129,11 +129,11 @@
     "closure": [
       {
         "tipologia": "Automatitzada",
-        "total": 19
+        "total": 20
       },
       {
         "tipologia": "Handoff - Sense motiu",
-        "total": 13
+        "total": 14
       },
       {
         "tipologia": "No cotitzable",
@@ -157,22 +157,22 @@
       }
     ],
     "incorrect": {
-      "total_cot": 4,
+      "total_cot": 5,
       "cot_ko": 0,
       "ko_llum": 0,
       "ko_gas": 0
     }
   },
   "week": {
-    "date_from": "2026-12-16",
-    "date_to": "2026-12-23",
+    "date_from": "2026-12-17",
+    "date_to": "2026-12-24",
     "funnel": [
       {
         "origen": "WA",
-        "conversaciones": 20,
-        "factura_total": 10,
-        "factura_chat": 8,
-        "factura_dades": 5,
+        "conversaciones": 17,
+        "factura_total": 9,
+        "factura_chat": 7,
+        "factura_dades": 4,
         "cotitzacions": 1,
         "contractes": 0,
         "contractes_llum": 0,
@@ -180,11 +180,11 @@
       },
       {
         "origen": "Landing",
-        "conversaciones": 4,
-        "factura_total": 4,
+        "conversaciones": 5,
+        "factura_total": 5,
         "factura_chat": 4,
-        "factura_dades": 1,
-        "cotitzacions": 0,
+        "factura_dades": 2,
+        "cotitzacions": 1,
         "contractes": 0,
         "contractes_llum": 0,
         "contractes_gas": 0
@@ -193,27 +193,31 @@
     "closure": [
       {
         "tipologia": "Automatitzada",
-        "total": 10
+        "total": 8
       },
       {
         "tipologia": "Handoff - Sense motiu",
         "total": 7
       },
       {
-        "tipologia": "Massa reintents",
-        "total": 3
+        "tipologia": "No cotitzable",
+        "total": 2
       },
       {
-        "tipologia": "No cotitzable",
+        "tipologia": "Massa reintents",
         "total": 2
       },
       {
         "tipologia": "Sense estalvi (llum)",
         "total": 2
+      },
+      {
+        "tipologia": "Error generic",
+        "total": 1
       }
     ],
     "incorrect": {
-      "total_cot": 1,
+      "total_cot": 2,
       "cot_ko": 0,
       "ko_llum": 0,
       "ko_gas": 0
@@ -504,12 +508,38 @@
     },
     {
       "semana": "2026-12-21",
-      "conversaciones": 8,
-      "cotitzacions": 0,
+      "conversaciones": 10,
+      "cotitzacions": 1,
       "contractes": 0
     }
   ],
   "raw": [
+    {
+      "conversation_id": "01a2a2af-dbcc-7ed0-a53b-9b860b99b76d",
+      "fecha": "2026-12-23",
+      "origen": "WA",
+      "factura": 0,
+      "factura_chat": 0,
+      "factura_dades": 0,
+      "cotizacion": 0,
+      "contrato": 0,
+      "contrato_luz": 0,
+      "contrato_gas": 0,
+      "tipologia": "Automatizada"
+    },
+    {
+      "conversation_id": "01a29f16-616c-72a0-a785-b44d73655d5d",
+      "fecha": "2026-12-22",
+      "origen": "Landing",
+      "factura": 1,
+      "factura_chat": 0,
+      "factura_dades": 1,
+      "cotizacion": 1,
+      "contrato": 0,
+      "contrato_luz": 0,
+      "contrato_gas": 0,
+      "tipologia": "Handoff - Sin motivo"
+    },
     {
       "conversation_id": "01a29d19-8bf0-7a03-af77-9e7f77601d3b",
       "fecha": "2026-12-22",
