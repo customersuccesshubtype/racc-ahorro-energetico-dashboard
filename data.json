@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T12:05:57Z",
+  "generated_at": "2026-12-24T12:14:52Z",
   "all": {
     "date_from": "2026-01-31",
-    "date_to": "2026-12-24",
+    "date_to": "2026-12-25",
     "funnel": [
       {
         "origen": "Landing",
@@ -17,11 +17,11 @@
       },
       {
         "origen": "WA",
-        "conversaciones": 1338,
-        "factura_total": 889,
-        "factura_chat": 751,
-        "factura_dades": 514,
-        "cotitzacions": 314,
+        "conversaciones": 1340,
+        "factura_total": 890,
+        "factura_chat": 752,
+        "factura_dades": 515,
+        "cotitzacions": 315,
         "contractes": 58,
         "contractes_llum": 47,
         "contractes_gas": 24
@@ -41,7 +41,7 @@
     "closure": [
       {
         "tipologia": "Automatitzada",
-        "total": 1675
+        "total": 1677
       },
       {
         "tipologia": "No cotitzable",
@@ -93,7 +93,7 @@
       }
     ],
     "incorrect": {
-      "total_cot": 898,
+      "total_cot": 899,
       "cot_ko": 65,
       "ko_llum": 52,
       "ko_gas": 13
@@ -101,15 +101,15 @@
   },
   "month": {
     "date_from": "2026-12-01",
-    "date_to": "2026-12-24",
+    "date_to": "2026-12-25",
     "funnel": [
       {
         "origen": "WA",
-        "conversaciones": 39,
-        "factura_total": 21,
-        "factura_chat": 19,
-        "factura_dades": 8,
-        "cotitzacions": 2,
+        "conversaciones": 41,
+        "factura_total": 22,
+        "factura_chat": 20,
+        "factura_dades": 9,
+        "cotitzacions": 3,
         "contractes": 0,
         "contractes_llum": 0,
         "contractes_gas": 0
@@ -129,7 +129,7 @@
     "closure": [
       {
         "tipologia": "Automatitzada",
-        "total": 20
+        "total": 22
       },
       {
         "tipologia": "Handoff - Sense motiu",
@@ -157,23 +157,23 @@
       }
     ],
     "incorrect": {
-      "total_cot": 5,
+      "total_cot": 6,
       "cot_ko": 0,
       "ko_llum": 0,
       "ko_gas": 0
     }
   },
   "week": {
-    "date_from": "2026-12-17",
-    "date_to": "2026-12-24",
+    "date_from": "2026-12-18",
+    "date_to": "2026-12-25",
     "funnel": [
       {
         "origen": "WA",
-        "conversaciones": 17,
-        "factura_total": 9,
-        "factura_chat": 7,
-        "factura_dades": 4,
-        "cotitzacions": 1,
+        "conversaciones": 18,
+        "factura_total": 10,
+        "factura_chat": 8,
+        "factura_dades": 5,
+        "cotitzacions": 2,
         "contractes": 0,
         "contractes_llum": 0,
         "contractes_gas": 0
@@ -193,7 +193,7 @@
     "closure": [
       {
         "tipologia": "Automatitzada",
-        "total": 8
+        "total": 10
       },
       {
         "tipologia": "Handoff - Sense motiu",
@@ -210,14 +210,10 @@
       {
         "tipologia": "Sense estalvi (llum)",
         "total": 2
-      },
-      {
-        "tipologia": "Error generic",
-        "total": 1
       }
     ],
     "incorrect": {
-      "total_cot": 2,
+      "total_cot": 3,
       "cot_ko": 0,
       "ko_llum": 0,
       "ko_gas": 0
@@ -508,12 +504,38 @@
     },
     {
       "semana": "2026-12-21",
-      "conversaciones": 10,
-      "cotitzacions": 1,
+      "conversaciones": 12,
+      "cotitzacions": 2,
       "contractes": 0
     }
   ],
   "raw": [
+    {
+      "conversation_id": "01a2a7a0-940f-7ae2-bcfd-74d6e5f409c7",
+      "fecha": "2026-12-24",
+      "origen": "WA",
+      "factura": 0,
+      "factura_chat": 0,
+      "factura_dades": 0,
+      "cotizacion": 0,
+      "contrato": 0,
+      "contrato_luz": 0,
+      "contrato_gas": 0,
+      "tipologia": "Automatizada"
+    },
+    {
+      "conversation_id": "01a2a33d-47ae-7473-99fe-168d3cd46dde",
+      "fecha": "2026-12-23",
+      "origen": "WA",
+      "factura": 1,
+      "factura_chat": 1,
+      "factura_dades": 1,
+      "cotizacion": 1,
+      "contrato": 0,
+      "contrato_luz": 0,
+      "contrato_gas": 0,
+      "tipologia": "Automatizada"
+    },
     {
       "conversation_id": "01a2a2af-dbcc-7ed0-a53b-9b860b99b76d",
       "fecha": "2026-12-23",
