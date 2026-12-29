@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T14:00:22Z",
+  "generated_at": "2026-12-29T13:24:34Z",
   "all": {
     "date_from": "2026-01-31",
-    "date_to": "2026-12-29",
+    "date_to": "2026-12-30",
     "funnel": [
       {
         "origen": "Landing",
@@ -101,7 +101,7 @@
   },
   "month": {
     "date_from": "2026-12-01",
-    "date_to": "2026-12-29",
+    "date_to": "2026-12-30",
     "funnel": [
       {
         "origen": "WA",
@@ -164,15 +164,15 @@
     }
   },
   "week": {
-    "date_from": "2026-12-22",
-    "date_to": "2026-12-29",
+    "date_from": "2026-12-23",
+    "date_to": "2026-12-30",
     "funnel": [
       {
         "origen": "WA",
-        "conversaciones": 10,
-        "factura_total": 4,
+        "conversaciones": 5,
+        "factura_total": 3,
         "factura_chat": 3,
-        "factura_dades": 2,
+        "factura_dades": 1,
         "cotitzacions": 1,
         "contractes": 0,
         "contractes_llum": 0,
@@ -180,11 +180,11 @@
       },
       {
         "origen": "Landing",
-        "conversaciones": 2,
-        "factura_total": 2,
+        "conversaciones": 1,
+        "factura_total": 1,
         "factura_chat": 1,
-        "factura_dades": 1,
-        "cotitzacions": 1,
+        "factura_dades": 0,
+        "cotitzacions": 0,
         "contractes": 0,
         "contractes_llum": 0,
         "contractes_gas": 0
@@ -193,23 +193,15 @@
     "closure": [
       {
         "tipologia": "Automatitzada",
-        "total": 8
+        "total": 5
       },
       {
         "tipologia": "Handoff - Sense motiu",
-        "total": 2
-      },
-      {
-        "tipologia": "Massa reintents",
-        "total": 1
-      },
-      {
-        "tipologia": "Sense estalvi (llum)",
         "total": 1
       }
     ],
     "incorrect": {
-      "total_cot": 2,
+      "total_cot": 1,
       "cot_ko": 0,
       "ko_llum": 0,
       "ko_gas": 0
