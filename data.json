@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T12:40:02Z",
+  "generated_at": "2026-12-31T12:56:44Z",
   "all": {
     "date_from": "2026-01-31",
-    "date_to": "2026-12-31",
+    "date_to": "2027-01-01",
     "funnel": [
       {
         "origen": "Landing",
@@ -101,7 +101,7 @@
   },
   "month": {
     "date_from": "2026-12-01",
-    "date_to": "2026-12-31",
+    "date_to": "2027-01-01",
     "funnel": [
       {
         "origen": "WA",
@@ -164,20 +164,9 @@
     }
   },
   "week": {
-    "date_from": "2026-12-24",
-    "date_to": "2026-12-31",
+    "date_from": "2026-12-25",
+    "date_to": "2027-01-01",
     "funnel": [
-      {
-        "origen": "WA",
-        "conversaciones": 3,
-        "factura_total": 1,
-        "factura_chat": 1,
-        "factura_dades": 0,
-        "cotitzacions": 0,
-        "contractes": 0,
-        "contractes_llum": 0,
-        "contractes_gas": 0
-      },
       {
         "origen": "Landing",
         "conversaciones": 1,
@@ -191,10 +180,6 @@
       }
     ],
     "closure": [
-      {
-        "tipologia": "Automatitzada",
-        "total": 3
-      },
       {
         "tipologia": "Handoff - Sense motiu",
         "total": 1
