@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T13:29:25Z",
+  "generated_at": "2027-01-02T12:01:10Z",
   "all": {
     "date_from": "2026-01-31",
-    "date_to": "2027-01-02",
+    "date_to": "2027-01-03",
     "funnel": [
       {
         "origen": "Landing",
@@ -17,7 +17,7 @@
       },
       {
         "origen": "WA",
-        "conversaciones": 1343,
+        "conversaciones": 1344,
         "factura_total": 892,
         "factura_chat": 754,
         "factura_dades": 515,
@@ -61,7 +61,7 @@
       },
       {
         "tipologia": "Massa reintents",
-        "total": 195
+        "total": 196
       },
       {
         "tipologia": "Sense estalvi (llum)",
@@ -101,31 +101,8 @@
   },
   "month": {
     "date_from": "2027-01-01",
-    "date_to": "2027-01-02",
-    "funnel": [],
-    "closure": [],
-    "incorrect": {
-      "total_cot": 0,
-      "cot_ko": 0,
-      "ko_llum": 0,
-      "ko_gas": 0
-    }
-  },
-  "week": {
-    "date_from": "2026-12-26",
-    "date_to": "2027-01-02",
+    "date_to": "2027-01-03",
     "funnel": [
-      {
-        "origen": "Landing",
-        "conversaciones": 1,
-        "factura_total": 1,
-        "factura_chat": 1,
-        "factura_dades": 0,
-        "cotitzacions": 0,
-        "contractes": 0,
-        "contractes_llum": 0,
-        "contractes_gas": 0
-      },
       {
         "origen": "WA",
         "conversaciones": 1,
@@ -140,11 +117,40 @@
     ],
     "closure": [
       {
-        "tipologia": "Automatitzada",
+        "tipologia": "Massa reintents",
+        "total": 1
+      }
+    ],
+    "incorrect": {
+      "total_cot": 0,
+      "cot_ko": 0,
+      "ko_llum": 0,
+      "ko_gas": 0
+    }
+  },
+  "week": {
+    "date_from": "2026-12-27",
+    "date_to": "2027-01-03",
+    "funnel": [
+      {
+        "origen": "WA",
+        "conversaciones": 2,
+        "factura_total": 0,
+        "factura_chat": 0,
+        "factura_dades": 0,
+        "cotitzacions": 0,
+        "contractes": 0,
+        "contractes_llum": 0,
+        "contractes_gas": 0
+      }
+    ],
+    "closure": [
+      {
+        "tipologia": "Massa reintents",
         "total": 1
       },
       {
-        "tipologia": "Handoff - Sense motiu",
+        "tipologia": "Automatitzada",
         "total": 1
       }
     ],
@@ -446,12 +452,25 @@
     },
     {
       "semana": "2026-12-28",
-      "conversaciones": 1,
+      "conversaciones": 2,
       "cotitzacions": 0,
       "contractes": 0
     }
   ],
   "raw": [
+    {
+      "conversation_id": "01a2d21f-82ab-7993-8313-53eb37dbc399",
+      "fecha": "2027-01-01",
+      "origen": "WA",
+      "factura": 0,
+      "factura_chat": 0,
+      "factura_dades": 0,
+      "cotizacion": 0,
+      "contrato": 0,
+      "contrato_luz": 0,
+      "contrato_gas": 0,
+      "tipologia": "Demasiados reintentos"
+    },
     {
       "conversation_id": "01a2cd82-0a66-75d0-815f-c987f6600f3e",
       "fecha": "2026-12-31",
